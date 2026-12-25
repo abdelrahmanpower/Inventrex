@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +36,7 @@
 <main id="main">
 
 <section class="hero cine arm-hero">
-<video class="bg" src="video/loop_title.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+<video class="bg" src="video/loop_title.mp4" poster="../img/loop_title.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
 <div class="wrap">
 <h1><span>ANUBIX</span> <span>robot arm</span></h1>
 <p>A six-joint humanoid arm: 3D printed structure, servo drive, geared clamp and an ESP32-S3 controller.</p>
@@ -44,7 +44,7 @@
 </section>
 <section class="block dark tight"><div class="wrap"><dl class="stats"><div><dd><span data-count="6">6</span></dd><dt>servo joints</dt></div><div><dd><span data-count="58">58</span> cm</dd><dt>reach in front of the shoulder</dt></div><div><dd><span data-count="1.83">1.83</span> kg</dd><dt>weight in the CAD model</dt></div><div><dd><span data-count="22">22</span></dd><dt>assembly steps</dt></div></dl><p class="fine">Figures come from the CAD model and design calculations.</p></div></section>
 
-<section class="block dark"><div class="wrap"><h2>Watch it come apart</h2><video class="explode-vid" src="video/explode.mp4" poster="img/explode-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="The ANUBIX arm coming apart into its parts and going back together"></video></div></section>
+<section class="block dark"><div class="wrap"><h2>Watch it come apart</h2><video class="explode-vid" data-src="video/explode.mp4" poster="img/explode-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="The ANUBIX arm coming apart into its parts and going back together"></video></div></section>
 
 <section class="block dark">
 <div class="wrap">
@@ -126,6 +126,6 @@
 </footer>
 <button class="pause" type="button" aria-pressed="false">Pause motion</button>
 <dialog class="box" aria-label="Enlarged picture"><button type="button" class="close">Close</button><img alt=""><p></p></dialog>
-<script src="site.js"></script>
+<script src="site.js?v=2"></script>
 </body>
 </html>

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +36,7 @@
 <main id="main">
 
 <section class="hero cine">
-<video class="bg" src="video/loop_title.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+<video class="bg" src="video/loop_title.mp4" poster="img/loop_title.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
 <div class="wrap">
 <h1><span>Make the</span> <span>complex work.</span></h1>
 <p>An engineering studio in Obour City, Egypt. We bring mechanical, electronic and embedded design together, from the first sketch to a functioning prototype.</p>
@@ -57,7 +57,7 @@
 <div><h2>ANUBIX, our humanoid robot arm</h2>
 <p>A six-joint, 3D printed arm with a geared clamp, designed, analysed and documented in-house.</p>
 <p class="actions"><a class="btn light" href="arm.html">Open the ANUBIX project</a></p></div>
-<div class="frame"><video class="clip" src="video/loop_joints.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
+<div class="frame"><video class="clip" data-src="video/loop_joints.mp4" poster="img/loop_joints.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
 </div>
 <div class="wrap"><dl class="stats"><div><dd><span data-count="6">6</span></dd><dt>servo joints</dt></div><div><dd><span data-count="58">58</span> cm</dd><dt>reach in front of the shoulder</dt></div><div><dd><span data-count="1.83">1.83</span> kg</dd><dt>weight in the CAD model</dt></div><div><dd><span data-count="22">22</span></dd><dt>assembly steps</dt></div></dl></div>
 </section>
@@ -115,6 +115,6 @@
 </footer>
 <button class="pause" type="button" aria-pressed="false">Pause motion</button>
 <dialog class="box" aria-label="Enlarged picture"><button type="button" class="close">Close</button><img alt=""><p></p></dialog>
-<script src="site.js"></script>
+<script src="site.js?v=2"></script>
 </body>
 </html>

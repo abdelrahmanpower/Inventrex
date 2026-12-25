@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../styles.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -36,7 +36,7 @@
 <main id="main">
 
 <section class="hero cine arm-hero">
-<video class="bg" src="../video/loop_title.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+<video class="bg" src="../video/loop_title.mp4" poster="../img/loop_title.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
 <div class="wrap">
 <h1><span>أنوبكس</span> <span>ذراع روبوتية</span></h1>
 <p>ذراع بشرية بستة مفاصل: هيكل مطبوع ثلاثي الأبعاد، ومحركات سيرفو، وقابض بتروس، ومتحكم ESP32-S3.</p>
@@ -44,7 +44,7 @@
 </section>
 <section class="block dark tight"><div class="wrap"><dl class="stats"><div><dd><span data-count="6">6</span></dd><dt>مفاصل سيرفو</dt></div><div><dd><span data-count="58">58</span> سم</dd><dt>مدى الوصول أمام الكتف</dt></div><div><dd><span data-count="1.83">1.83</span> كجم</dd><dt>الوزن في نموذج CAD</dt></div><div><dd><span data-count="22">22</span></dd><dt>خطوة تجميع</dt></div></dl><p class="fine">الأرقام مأخوذة من نموذج CAD وحسابات التصميم.</p></div></section>
 
-<section class="block dark"><div class="wrap"><h2>شاهد الذراع تتفكك وتتجمع</h2><video class="explode-vid" src="../video/explode.mp4" poster="../img/explode-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="ذراع أنوبكس تتفكك إلى أجزائها ثم تتجمع"></video></div></section>
+<section class="block dark"><div class="wrap"><h2>شاهد الذراع تتفكك وتتجمع</h2><video class="explode-vid" data-src="../video/explode.mp4" poster="../img/explode-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="ذراع أنوبكس تتفكك إلى أجزائها ثم تتجمع"></video></div></section>
 
 <section class="block dark">
 <div class="wrap">
@@ -126,6 +126,6 @@
 </footer>
 <button class="pause" type="button" aria-pressed="false">إيقاف الحركة</button>
 <dialog class="box" aria-label="صورة مكبرة"><button type="button" class="close">إغلاق</button><img alt=""><p></p></dialog>
-<script src="../site.js"></script>
+<script src="../site.js?v=2"></script>
 </body>
 </html>

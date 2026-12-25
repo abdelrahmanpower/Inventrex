@@ -98,3 +98,14 @@ document.addEventListener('click',e=>{
   else if(e.target===box||e.target.closest('.box .close'))box.close();
 });
 $$('.card,.pipe li,.c-steps li,.c-panel').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=(i%3)*90+'ms';seen.observe(el)});
+
+/* some phones block autoplay: start the videos on the first touch */
+addEventListener('touchstart',()=>{if(!still)$$('video').forEach(v=>v.play().catch(()=>{}))},{once:true,passive:true});
+
+/* later videos download only when you get near them, so the opening one loads first */
+const near=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;
+  const v=e.target;near.unobserve(v);v.src=v.dataset.src;
+  if(!still)v.play().catch(()=>{});
+}),{rootMargin:'300px'});
+$$('video[data-src]').forEach(v=>near.observe(v));

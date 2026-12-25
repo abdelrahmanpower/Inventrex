@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../styles.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -36,7 +36,7 @@
 <main id="main">
 
 <section class="hero cine">
-<video class="bg" src="../video/loop_title.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+<video class="bg" src="../video/loop_title.mp4" poster="../img/loop_title.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
 <div class="wrap">
 <h1><span>نجعل المعقد</span> <span>يعمل.</span></h1>
 <p>استوديو هندسي في مدينة العبور بمصر. نجمع التصميم الميكانيكي والإلكتروني والمدمج معًا، من الرسمة الأولى إلى نموذج أولي يعمل.</p>
@@ -57,7 +57,7 @@
 <div><h2>أنوبكس، ذراعنا الروبوتية البشرية</h2>
 <p>ذراع بستة مفاصل مطبوعة ثلاثية الأبعاد بقابض بتروس، صممناها وحللناها ووثقناها داخليًا.</p>
 <p class="actions"><a class="btn light" href="arm.html">افتح مشروع أنوبكس</a></p></div>
-<div class="frame"><video class="clip" src="../video/loop_joints.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
+<div class="frame"><video class="clip" data-src="../video/loop_joints.mp4" poster="../img/loop_joints.webp" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
 </div>
 <div class="wrap"><dl class="stats"><div><dd><span data-count="6">6</span></dd><dt>مفاصل سيرفو</dt></div><div><dd><span data-count="58">58</span> سم</dd><dt>مدى الوصول أمام الكتف</dt></div><div><dd><span data-count="1.83">1.83</span> كجم</dd><dt>الوزن في نموذج CAD</dt></div><div><dd><span data-count="22">22</span></dd><dt>خطوة تجميع</dt></div></dl></div>
 </section>
@@ -115,6 +115,6 @@
 </footer>
 <button class="pause" type="button" aria-pressed="false">إيقاف الحركة</button>
 <dialog class="box" aria-label="صورة مكبرة"><button type="button" class="close">إغلاق</button><img alt=""><p></p></dialog>
-<script src="../site.js"></script>
+<script src="../site.js?v=2"></script>
 </body>
 </html>

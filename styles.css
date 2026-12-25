@@ -313,3 +313,16 @@ footer .brand img{height:64px}
 [dir=rtl] .skip{left:auto;right:-999px}[dir=rtl] .skip:focus{right:8px}[dir=rtl]{overflow-x:clip}
 @media(max-width:520px){.top .bar{gap:8px}.top .brand{min-width:0;flex:0 1 auto}.top .brand img{width:min(176px,46vw);height:auto}.top .bar .lang{padding:7px 9px;font-size:.8rem}.top .bar .menu{padding-inline:11px}}
 .explode-vid{display:block;width:100%;aspect-ratio:16/9;border:1px solid rgba(34,211,238,.18);border-radius:12px}
+
+/* phone menu: a solid full-height panel */
+@media(max-width:860px){
+.top{background:#070B14;backdrop-filter:none}
+nav#nav{background:#070B14;background-color:#070B14;height:calc(100dvh - 100%);max-height:none;padding:8px 20px 40px;gap:0;align-items:stretch;overflow-y:auto;overscroll-behavior:contain}
+nav#nav>a:not(.btn),nav#nav summary{display:block;padding:17px 0;font-size:18px;border-bottom:1px solid rgba(255,255,255,.1)}
+nav#nav .drop ul{position:static;width:auto;margin:6px 0 10px;padding:6px 0;border:0;border-radius:8px;background:#0d1a2f;box-shadow:none}
+nav#nav .drop li a{padding:12px 16px}
+nav#nav .btn{margin-top:22px;text-align:center}
+body:has(#nav.open) .pause{display:none}
+body:has(#nav.open){overflow:hidden}
+.cine video.bg{object-position:74% 50%}
+}
