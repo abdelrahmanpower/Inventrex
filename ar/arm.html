@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ذراع أنوبكس الروبوتية | INVENTREX</title>
+<meta name="description" content="أنوبكس ذراع روبوتية بشرية بستة مفاصل ومطبوعة ثلاثية الأبعاد من تصميم INVENTREX، مع تحليل العزم والإجهاد ودليل تجميع من 22 خطوة.">
+<link rel="canonical" href="https://inventrex.net/arm.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ذراع أنوبكس الروبوتية | INVENTREX">
+<meta property="og:description" content="أنوبكس ذراع روبوتية بشرية بستة مفاصل ومطبوعة ثلاثية الأبعاد من تصميم INVENTREX، مع تحليل العزم والإجهاد ودليل تجميع من 22 خطوة.">
+<meta property="og:url" content="https://inventrex.net/arm.html">
+<meta property="og:image" content="https://inventrex.net/img/og.png">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="./"><img src="../img/logo.png" width="900" height="191" alt="INVENTREX للهندسة وتطوير المنتجات"></a>
+<a class="lang" href="../arm.html" lang="en">English</a><button class="menu" type="button" aria-expanded="false" aria-controls="nav">القائمة</button>
+<nav id="nav" aria-label="الرئيسية">
+<details class="drop"><summary>خدماتنا</summary><ul><li><a href="electronics.html">الإلكترونيات وتصميم الدوائر المطبوعة</a></li><li><a href="embedded.html">الأنظمة المدمجة والمتصلة</a></li><li><a href="robotics.html">الروبوتات والأتمتة</a></li><li><a href="prototyping.html">البحث والتطوير والنماذج الأولية</a></li><li><a href="reverse-engineering.html">الهندسة العكسية</a></li><li><a href="mechanical.html">التصميم الميكانيكي</a></li></ul></details>
+<a href="arm.html">مشروع أنوبكس</a>
+<a href="./#process">طريقة العمل</a>
+<a href="./#about">من نحن</a>
+<a class="btn small" href="#contact">ابدأ مشروعك</a>
+</nav>
+</div>
+</header>
+<main id="main">
+
+<section class="hero cine arm-hero">
+<video class="bg" src="../video/loop_title.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+<div class="wrap">
+<h1><span>أنوبكس</span> <span>ذراع روبوتية</span></h1>
+<p>ذراع بشرية بستة مفاصل: هيكل مطبوع ثلاثي الأبعاد، ومحركات سيرفو، وقابض بتروس، ومتحكم ESP32-S3.</p>
+</div>
+</section>
+<section class="block dark tight"><div class="wrap"><dl class="stats"><div><dd><span data-count="6">6</span></dd><dt>مفاصل سيرفو</dt></div><div><dd><span data-count="58">58</span> سم</dd><dt>مدى الوصول أمام الكتف</dt></div><div><dd><span data-count="1.83">1.83</span> كجم</dd><dt>الوزن في نموذج CAD</dt></div><div><dd><span data-count="22">22</span></dd><dt>خطوة تجميع</dt></div></dl><p class="fine">الأرقام مأخوذة من نموذج CAD وحسابات التصميم.</p></div></section>
+
+<section class="block dark"><div class="wrap"><h2>شاهد الذراع تتفكك وتتجمع</h2><video class="explode-vid" src="../video/explode.mp4" poster="../img/explode-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="ذراع أنوبكس تتفكك إلى أجزائها ثم تتجمع"></video></div></section>
+
+<section class="block dark">
+<div class="wrap">
+<h2>ستة مفاصل</h2>
+<div class="show" data-every="3200">
+<div class="screen"><img src="../img/joint1.webp" width="1400" height="788" alt="حركة مفصل رفع الكتف" loading="lazy" class="on"><img src="../img/joint2.webp" width="1400" height="788" alt="حركة مفصل ميل الكتف" loading="lazy" ><img src="../img/joint3.webp" width="1400" height="788" alt="حركة مفصل دوران الكتف" loading="lazy" ><img src="../img/joint4.webp" width="1400" height="788" alt="حركة مفصل الكوع" loading="lazy" ><img src="../img/joint5.webp" width="1400" height="788" alt="حركة مفصل دوران الرسغ" loading="lazy" ><img src="../img/joint6.webp" width="1400" height="788" alt="حركة القابض" loading="lazy" ></div>
+<div class="tabs"><button type="button" aria-pressed="true">J1 رفع الكتف<small>من −40° إلى 130°</small></button><button type="button" aria-pressed="false">J2 ميل الكتف<small>من 0° إلى 120°</small></button><button type="button" aria-pressed="false">J3 دوران الكتف<small>±85°</small></button><button type="button" aria-pressed="false">J4 الكوع<small>من 0° إلى 120°</small></button><button type="button" aria-pressed="false">J5 دوران الرسغ<small>±90°</small></button><button type="button" aria-pressed="false">J6 القابض<small>من 0° إلى 45°</small></button></div>
+</div>
+</div>
+</section>
+
+<section class="block dark tight">
+<div class="wrap">
+<h2>الالتقاط والوضع</h2>
+<p>المفاصل الستة تعمل معًا على حِمل 200 جرام، في المحاكاة.</p>
+<div class="show" data-every="2000"><div class="screen"><img src="../img/pick1.webp" width="1400" height="788" alt="الوصول إلى الكوب" loading="lazy" class="on"><img src="../img/pick2.webp" width="1400" height="788" alt="رفع كوب وزنه 200 جرام" loading="lazy" ><img src="../img/pick3.webp" width="1400" height="788" alt="تدوير الرسغ" loading="lazy" ><img src="../img/pick4.webp" width="1400" height="788" alt="فتح القابض" loading="lazy" ></div></div>
+</div>
+</section>
+
+<section class="block">
+<div class="wrap">
+<h2>التجميع في 22 خطوة</h2>
+<div class="player">
+<div class="screen white"><img src="../img/step01.webp" width="1100" height="770" alt="الخطوة 1: تثبيت الحشوات النحاسية" loading="lazy" class="on"><img src="../img/step02.webp" width="1100" height="770" alt="الخطوة 2: تثبيت رولمان البلي" loading="lazy" ><img src="../img/step03.webp" width="1100" height="770" alt="الخطوة 3: سيرفو J1 في لوح الجذع" loading="lazy" ><img src="../img/step04.webp" width="1100" height="770" alt="الخطوة 4: قرص السيرفو على كأس الكتف" loading="lazy" ><img src="../img/step05.webp" width="1100" height="770" alt="الخطوة 5: كأس الكتف على J1" loading="lazy" ><img src="../img/step06.webp" width="1100" height="770" alt="الخطوة 6: سيرفو J2 في الكأس" loading="lazy" ><img src="../img/step07.webp" width="1100" height="770" alt="الخطوة 7: قرص السيرفو أسفل شوكة الكتف" loading="lazy" ><img src="../img/step08.webp" width="1100" height="770" alt="الخطوة 8: سيرفو J3 في طوق العضد" loading="lazy" ><img src="../img/step09.webp" width="1100" height="770" alt="الخطوة 9: تركيب الشوكة في الطوق" loading="lazy" ><img src="../img/step10.webp" width="1100" height="770" alt="الخطوة 10: العضد على الطوق" loading="lazy" ><img src="../img/step11.webp" width="1100" height="770" alt="الخطوة 11: العضد على الكتف" loading="lazy" ><img src="../img/step12.webp" width="1100" height="770" alt="الخطوة 12: سيرفو J4 في طرف الكوع" loading="lazy" ><img src="../img/step13.webp" width="1100" height="770" alt="الخطوة 13: شوكة الكوع على الكوع" loading="lazy" ><img src="../img/step14.webp" width="1100" height="770" alt="الخطوة 14: سيرفو J5 في الشوكة" loading="lazy" ><img src="../img/step15.webp" width="1100" height="770" alt="الخطوة 15: طوق الدوران أسفل الشوكة" loading="lazy" ><img src="../img/step16.webp" width="1100" height="770" alt="الخطوة 16: محور الدوران على J5" loading="lazy" ><img src="../img/step17.webp" width="1100" height="770" alt="الخطوة 17: الساعد على المحور" loading="lazy" ><img src="../img/step18.webp" width="1100" height="770" alt="الخطوة 18: سيرفو القابض في قاعدته" loading="lazy" ><img src="../img/step19.webp" width="1100" height="770" alt="الخطوة 19: قاعدة القابض على الساعد" loading="lazy" ><img src="../img/step20.webp" width="1100" height="770" alt="الخطوة 20: الأصابع على القابض" loading="lazy" ><img src="../img/step21.webp" width="1100" height="770" alt="الخطوة 21: لصق وسادات الإمساك" loading="lazy" ><img src="../img/step22.webp" width="1100" height="770" alt="الخطوة 22: تثبيت الذراع وتوصيل المحركات" loading="lazy" ></div>
+<p class="step-name" aria-live="off">1. تثبيت الحشوات النحاسية</p>
+<div class="controls"><button class="btn small" type="button" data-play>تشغيل</button><input type="range" min="1" max="22" value="1" aria-label="خطوة التجميع"></div>
+</div>
+</div>
+</section>
+
+<section class="block mist">
+<div class="wrap split">
+<div><h2>أين يتركز الوزن</h2><p>محركات السيرفو الثقيلة قريبة من الكتف. أوزان كل مجموعة متحركة من نموذج SOLIDWORKS.</p><ul class="bars"><li><span>مثبت على الجذع</span><i style="--w:0.905"></i><b>352 g</b></li><li><span>يحركه J1</span><i style="--w:1.000"></i><b>389 g</b></li><li><span>يحركه J2</span><i style="--w:0.393"></i><b>153 g</b></li><li><span>العضد</span><i style="--w:0.987"></i><b>384 g</b></li><li><span>يحركه J4</span><i style="--w:0.614"></i><b>239 g</b></li><li><span>الساعد</span><i style="--w:0.609"></i><b>237 g</b></li><li><span>القابض</span><i style="--w:0.185"></i><b>72 g</b></li></ul></div>
+<div><h2>مدى حركة كل مفصل</h2><table><tbody><tr><td>J1</td><th scope="row">رفع الكتف</th><td>من −40° إلى 130°</td></tr><tr><td>J2</td><th scope="row">ميل الكتف</th><td>من 0° إلى 120°</td></tr><tr><td>J3</td><th scope="row">دوران الكتف</th><td>±85°</td></tr><tr><td>J4</td><th scope="row">الكوع</th><td>من 0° إلى 120°</td></tr><tr><td>J5</td><th scope="row">دوران الرسغ</th><td>±90°</td></tr><tr><td>J6</td><th scope="row">القابض</th><td>من 0° إلى 45°</td></tr></tbody></table></div>
+</div>
+</section>
+
+<section class="block">
+<div class="wrap">
+<h2>الرسومات الهندسية</h2>
+<div class="sheets"><figure class="sheet"><img src="../img/sizes.webp" width="1400" height="1700" alt="أطوال الوصلات" loading="lazy" ><figcaption>أطوال الوصلات</figcaption></figure><figure class="sheet"><img src="../img/servos.webp" width="1400" height="1235" alt="محركات السيرفو داخل الذراع" loading="lazy" ><figcaption>محركات السيرفو داخل الذراع</figcaption></figure><figure class="sheet"><img src="../img/area.webp" width="1400" height="788" alt="نطاق العمل" loading="lazy" ><figcaption>نطاق العمل</figcaption></figure><figure class="sheet"><img src="../img/wiring.webp" width="1400" height="904" alt="التوصيل بلوحة التحكم" loading="lazy" ><figcaption>التوصيل بلوحة التحكم</figcaption></figure></div>
+</div>
+</section>
+<section class="block gallery "><div class="wrap"><h2>تحليل الإجهاد</h2><p>كل جزء مطبوع فُحص بالمحاكاة قبل الطباعة.</p><div class="cards feature"><figure class="card "><button type="button" class="zoom" aria-label="تكبير: محاكاة الإجهاد"><img src="../img/g-sim.webp" width="1400" height="734" alt="محاكاة الإجهاد. الأزرق إجهاد خفيف، والألوان الأدفأ تبين أين تتحمل المادة أكبر جهد." loading="lazy"></button><figcaption><b>محاكاة الإجهاد</b>الأزرق إجهاد خفيف، والألوان الأدفأ تبين أين تتحمل المادة أكبر جهد.</figcaption></figure><figure class="card "><button type="button" class="zoom" aria-label="تكبير: أماكن تأثير الأحمال"><img src="../img/g-loads.webp" width="1367" height="976" alt="أماكن تأثير الأحمال. السهم الأحمر هو الحِمل، والأسهم الزرقاء وزن الذراع نفسها." loading="lazy"></button><figcaption><b>أماكن تأثير الأحمال</b>السهم الأحمر هو الحِمل، والأسهم الزرقاء وزن الذراع نفسها.</figcaption></figure><figure class="card "><button type="button" class="zoom" aria-label="تكبير: قوة كل جزء"><img src="../img/g-strength.webp" width="1400" height="827" alt="قوة كل جزء. نسبة ما يستخدمه كل جزء من قوة المادة." loading="lazy"></button><figcaption><b>قوة كل جزء</b>نسبة ما يستخدمه كل جزء من قوة المادة.</figcaption></figure></div></div></section>
+<section class="block gallery mist"><div class="wrap"><h2>تحليل العزم</h2><p>اختير كل سيرفو حسب أصعب وضعية عليه.</p><div class="cards feature"><figure class="card "><button type="button" class="zoom" aria-label="تكبير: العزم على كل سيرفو"><img src="../img/g-torque.webp" width="1400" height="859" alt="العزم على كل سيرفو. نسبة ما تحتاجه أصعب وضعية من قوة كل محرك." loading="lazy"></button><figcaption><b>العزم على كل سيرفو</b>نسبة ما تحتاجه أصعب وضعية من قوة كل محرك.</figcaption></figure><figure class="card "><button type="button" class="zoom" aria-label="تكبير: العزم خلال الحركة"><img src="../img/g-torquet.webp" width="1400" height="780" alt="العزم خلال الحركة. الحمل على أربعة مفاصل ثانية بثانية." loading="lazy"></button><figcaption><b>العزم خلال الحركة</b>الحمل على أربعة مفاصل ثانية بثانية.</figcaption></figure><figure class="card "><button type="button" class="zoom" aria-label="تكبير: الحمل مقابل مدى الوصول"><img src="../img/g-reach.webp" width="1400" height="830" alt="الحمل مقابل مدى الوصول. كلما ابتعدت اليد عن الكتف قلّ ما تستطيع رفعه." loading="lazy"></button><figcaption><b>الحمل مقابل مدى الوصول</b>كلما ابتعدت اليد عن الكتف قلّ ما تستطيع رفعه.</figcaption></figure></div></div></section>
+<section class="contact" id="contact">
+<div class="orbit" aria-hidden="true"><svg class="ill" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="spin" style="transform-origin:44px 46px"><circle cx="44" cy="46" r="20"/><circle cx="44" cy="46" r="24" stroke-width="5" stroke-dasharray="7.54" stroke-linecap="butt"/><circle cx="44" cy="46" r="4"/></g><g class="spinr" style="transform-origin:84px 46px"><circle cx="84" cy="46" r="12"/><circle cx="84" cy="46" r="16" stroke-width="5" stroke-dasharray="5.03" stroke-linecap="butt"/><circle cx="84" cy="46" r="4"/></g></svg></div>
+<div class="wrap">
+<div class="c-head"><h2>لديك فكرة لآلية؟</h2><p>أخبرنا بما يجب أن تحركه أو ترفعه أو تمسكه، وسنقترح طريقًا عمليًا.</p></div>
+<ol class="c-steps"><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9h34v24H22l-9 8v-8H7zM15 18h18M15 25h12"/></svg><div><b>ترسل ملخصًا قصيرًا</b>الفكرة، وما يجب أن تفعله، وأي حدود تعرفها.</div></li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15V6h9M33 6h9v9M42 33v9h-9M15 42H6v-9M6 24h36"/></svg><div><b>نراجعه</b>نقرؤه ونسأل عن أي شيء غير واضح.</div></li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5h18l9 9v29H11zM29 5v9h9M18 24h13M18 31h13M18 17h5"/></svg><div><b>نقترح طريقًا</b>النطاق المقترح والمراحل وما ستستلمه.</div></li></ol>
+<div class="c-panel">
+<form id="brief">
+<fieldset class="wide"><legend>ماذا تحتاج؟</legend><div class="chips"><button type="button" class="chip" aria-pressed="false" data-subject="استفسار عن الإلكترونيات والدوائر المطبوعة">الإلكترونيات وتصميم الدوائر المطبوعة</button><button type="button" class="chip" aria-pressed="false" data-subject="استفسار عن الأنظمة المدمجة">الأنظمة المدمجة والمتصلة</button><button type="button" class="chip" aria-pressed="false" data-subject="استفسار عن الروبوتات والأتمتة">الروبوتات والأتمتة</button><button type="button" class="chip" aria-pressed="false" data-subject="استفسار عن البحث والتطوير">البحث والتطوير والنماذج الأولية</button><button type="button" class="chip" aria-pressed="false" data-subject="استفسار عن الهندسة العكسية">الهندسة العكسية</button><button type="button" class="chip" aria-pressed="false" data-subject="استفسار عن التصميم الميكانيكي">التصميم الميكانيكي</button></div></fieldset>
+<label>اسمك<input name="name" autocomplete="name" required></label>
+<label>بريدك الإلكتروني<input name="email" type="email" autocomplete="email" required></label>
+<label class="wide">الموضوع<input name="subject" value="استفسار عن ذراع روبوتية" required></label>
+<label class="wide">مشروعك<textarea name="body" rows="6" required placeholder="ما الذي تحاول صنعه؟ اذكر الموعد المطلوب وما لديك بالفعل."></textarea></label>
+<div class="wide"><button class="btn" type="submit">إنشاء مسودة بريد</button>
+<p class="note">يفتح هذا تطبيق البريد لديك. أرفق الرسومات أو الملفات هناك ثم أرسل.</p></div>
+</form>
+<aside>
+<h3>تواصل معنا مباشرة</h3>
+<a class="bigmail" href="mailto:info@inventrex.net">info@inventrex.net</a>
+<button type="button" class="copy">نسخ العنوان</button><p class="tel">الهاتف: <a href="tel:+201006257872" dir="ltr">+20 100 625 7872</a></p><p class="tel">واتساب: <a href="https://wa.me/201006257872" target="_blank" rel="noopener" dir="ltr">+20 100 625 7872</a></p>
+<h3>موقعنا</h3>
+<p>مدينة العبور، مصر</p>
+<h3>من المفيد إرفاق</h3>
+<ul><li>وصف قصير</li><li>رسومات أو صور أو ملفات</li><li>الموعد المطلوب</li></ul>
+</aside>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap foot">
+<a class="brand" href="./"><img src="../img/logo.png" width="900" height="191" alt="INVENTREX للهندسة وتطوير المنتجات"></a>
+<p>مدينة العبور، مصر · © <span id="year">2026</span> INVENTREX</p>
+</div>
+</footer>
+<button class="pause" type="button" aria-pressed="false">إيقاف الحركة</button>
+<dialog class="box" aria-label="صورة مكبرة"><button type="button" class="close">إغلاق</button><img alt=""><p></p></dialog>
+<script src="../site.js"></script>
+</body>
+</html>

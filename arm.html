@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANUBIX robot arm | INVENTREX</title>
+<meta name="description" content="ANUBIX is a six-joint, 3D printed humanoid robot arm designed by INVENTREX, with torque and stress analysis and a 22-step assembly guide.">
+<link rel="canonical" href="https://inventrex.net/arm.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ANUBIX robot arm | INVENTREX">
+<meta property="og:description" content="ANUBIX is a six-joint, 3D printed humanoid robot arm designed by INVENTREX, with torque and stress analysis and a 22-step assembly guide.">
+<meta property="og:url" content="https://inventrex.net/arm.html">
+<meta property="og:image" content="https://inventrex.net/img/og.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="./"><img src="img/logo.png" width="900" height="191" alt="INVENTREX, engineering and product development"></a>
+<a class="lang" href="ar/arm.html" lang="ar">العربية</a><button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main">
+<details class="drop"><summary>Capabilities</summary><ul><li><a href="electronics.html">Electronics &amp; PCB design</a></li><li><a href="embedded.html">Embedded &amp; connected systems</a></li><li><a href="robotics.html">Robotics &amp; automation</a></li><li><a href="prototyping.html">R&amp;D &amp; prototyping</a></li><li><a href="reverse-engineering.html">Reverse engineering</a></li><li><a href="mechanical.html">Mechanical design</a></li></ul></details>
+<a href="arm.html">ANUBIX project</a>
+<a href="./#process">Process</a>
+<a href="./#about">About</a>
+<a class="btn small" href="#contact">Start a project</a>
+</nav>
+</div>
+</header>
+<main id="main">
+
+<section class="hero cine arm-hero">
+<video class="bg" src="video/loop_title.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+<div class="wrap">
+<h1><span>ANUBIX</span> <span>robot arm</span></h1>
+<p>A six-joint humanoid arm: 3D printed structure, servo drive, geared clamp and an ESP32-S3 controller.</p>
+</div>
+</section>
+<section class="block dark tight"><div class="wrap"><dl class="stats"><div><dd><span data-count="6">6</span></dd><dt>servo joints</dt></div><div><dd><span data-count="58">58</span> cm</dd><dt>reach in front of the shoulder</dt></div><div><dd><span data-count="1.83">1.83</span> kg</dd><dt>weight in the CAD model</dt></div><div><dd><span data-count="22">22</span></dd><dt>assembly steps</dt></div></dl><p class="fine">Figures come from the CAD model and design calculations.</p></div></section>
+
+<section class="block dark"><div class="wrap"><h2>Watch it come apart</h2><video class="explode-vid" src="video/explode.mp4" poster="img/explode-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="The ANUBIX arm coming apart into its parts and going back together"></video></div></section>
+
+<section class="block dark">
+<div class="wrap">
+<h2>Six joints</h2>
+<div class="show" data-every="3200">
+<div class="screen"><img src="img/joint1.webp" width="1400" height="788" alt="Shoulder pitch joint in motion" loading="lazy" class="on"><img src="img/joint2.webp" width="1400" height="788" alt="Shoulder roll joint in motion" loading="lazy" ><img src="img/joint3.webp" width="1400" height="788" alt="Shoulder yaw joint in motion" loading="lazy" ><img src="img/joint4.webp" width="1400" height="788" alt="Elbow joint in motion" loading="lazy" ><img src="img/joint5.webp" width="1400" height="788" alt="Wrist twist joint in motion" loading="lazy" ><img src="img/joint6.webp" width="1400" height="788" alt="Clamp joint in motion" loading="lazy" ></div>
+<div class="tabs"><button type="button" aria-pressed="true">J1 Shoulder pitch<small>−40° to 130°</small></button><button type="button" aria-pressed="false">J2 Shoulder roll<small>0° to 120°</small></button><button type="button" aria-pressed="false">J3 Shoulder yaw<small>±85°</small></button><button type="button" aria-pressed="false">J4 Elbow<small>0° to 120°</small></button><button type="button" aria-pressed="false">J5 Wrist twist<small>±90°</small></button><button type="button" aria-pressed="false">J6 Clamp<small>0° to 45°</small></button></div>
+</div>
+</div>
+</section>
+
+<section class="block dark tight">
+<div class="wrap">
+<h2>Pick and place</h2>
+<p>All six joints working together on a 200 g load, shown in simulation.</p>
+<div class="show" data-every="2000"><div class="screen"><img src="img/pick1.webp" width="1400" height="788" alt="Reaching for a cup" loading="lazy" class="on"><img src="img/pick2.webp" width="1400" height="788" alt="Lifting a 200 g cup" loading="lazy" ><img src="img/pick3.webp" width="1400" height="788" alt="Twisting the wrist" loading="lazy" ><img src="img/pick4.webp" width="1400" height="788" alt="Opening the clamp" loading="lazy" ></div></div>
+</div>
+</section>
+
+<section class="block">
+<div class="wrap">
+<h2>Assembly in 22 steps</h2>
+<div class="player">
+<div class="screen white"><img src="img/step01.webp" width="1100" height="770" alt="Step 1: Press in the brass inserts" loading="lazy" class="on"><img src="img/step02.webp" width="1100" height="770" alt="Step 2: Press in the bearings" loading="lazy" ><img src="img/step03.webp" width="1100" height="770" alt="Step 3: J1 servo into the torso plate" loading="lazy" ><img src="img/step04.webp" width="1100" height="770" alt="Step 4: Horn on the shoulder cup" loading="lazy" ><img src="img/step05.webp" width="1100" height="770" alt="Step 5: Shoulder cup onto J1" loading="lazy" ><img src="img/step06.webp" width="1100" height="770" alt="Step 6: J2 servo into the cup" loading="lazy" ><img src="img/step07.webp" width="1100" height="770" alt="Step 7: Horn under the shoulder yoke" loading="lazy" ><img src="img/step08.webp" width="1100" height="770" alt="Step 8: J3 servo into the arm collar" loading="lazy" ><img src="img/step09.webp" width="1100" height="770" alt="Step 9: Yoke into the collar" loading="lazy" ><img src="img/step10.webp" width="1100" height="770" alt="Step 10: Upper arm onto the collar" loading="lazy" ><img src="img/step11.webp" width="1100" height="770" alt="Step 11: Upper arm onto the shoulder" loading="lazy" ><img src="img/step12.webp" width="1100" height="770" alt="Step 12: J4 servo into the elbow end" loading="lazy" ><img src="img/step13.webp" width="1100" height="770" alt="Step 13: Elbow fork onto the elbow" loading="lazy" ><img src="img/step14.webp" width="1100" height="770" alt="Step 14: J5 servo into the fork" loading="lazy" ><img src="img/step15.webp" width="1100" height="770" alt="Step 15: Twist collar under the fork" loading="lazy" ><img src="img/step16.webp" width="1100" height="770" alt="Step 16: Twist hub onto J5" loading="lazy" ><img src="img/step17.webp" width="1100" height="770" alt="Step 17: Forearm onto the hub" loading="lazy" ><img src="img/step18.webp" width="1100" height="770" alt="Step 18: Clamp servo into the clamp base" loading="lazy" ><img src="img/step19.webp" width="1100" height="770" alt="Step 19: Clamp base onto the forearm" loading="lazy" ><img src="img/step20.webp" width="1100" height="770" alt="Step 20: Fingers onto the clamp" loading="lazy" ><img src="img/step21.webp" width="1100" height="770" alt="Step 21: Glue in the grip pads" loading="lazy" ><img src="img/step22.webp" width="1100" height="770" alt="Step 22: Mount the arm and connect the servos" loading="lazy" ></div>
+<p class="step-name" aria-live="off">1. Press in the brass inserts</p>
+<div class="controls"><button class="btn small" type="button" data-play>Play</button><input type="range" min="1" max="22" value="1" aria-label="Assembly step"></div>
+</div>
+</div>
+</section>
+
+<section class="block mist">
+<div class="wrap split">
+<div><h2>Where the weight sits</h2><p>The heavy servos stay close to the shoulder. Weights of each moving group from the SOLIDWORKS model.</p><ul class="bars"><li><span>Fixed to the torso</span><i style="--w:0.905"></i><b>352 g</b></li><li><span>Turned by J1</span><i style="--w:1.000"></i><b>389 g</b></li><li><span>Turned by J2</span><i style="--w:0.393"></i><b>153 g</b></li><li><span>Upper arm</span><i style="--w:0.987"></i><b>384 g</b></li><li><span>Turned by J4</span><i style="--w:0.614"></i><b>239 g</b></li><li><span>Forearm</span><i style="--w:0.609"></i><b>237 g</b></li><li><span>Clamp</span><i style="--w:0.185"></i><b>72 g</b></li></ul></div>
+<div><h2>Range of each joint</h2><table><tbody><tr><td>J1</td><th scope="row">Shoulder pitch</th><td>−40° to 130°</td></tr><tr><td>J2</td><th scope="row">Shoulder roll</th><td>0° to 120°</td></tr><tr><td>J3</td><th scope="row">Shoulder yaw</th><td>±85°</td></tr><tr><td>J4</td><th scope="row">Elbow</th><td>0° to 120°</td></tr><tr><td>J5</td><th scope="row">Wrist twist</th><td>±90°</td></tr><tr><td>J6</td><th scope="row">Clamp</th><td>0° to 45°</td></tr></tbody></table></div>
+</div>
+</section>
+
+<section class="block">
+<div class="wrap">
+<h2>Engineering drawings</h2>
+<div class="sheets"><figure class="sheet"><img src="img/sizes.webp" width="1400" height="1700" alt="Link lengths" loading="lazy" ><figcaption>Link lengths</figcaption></figure><figure class="sheet"><img src="img/servos.webp" width="1400" height="1235" alt="Servos inside the arm" loading="lazy" ><figcaption>Servos inside the arm</figcaption></figure><figure class="sheet"><img src="img/area.webp" width="1400" height="788" alt="Working area" loading="lazy" ><figcaption>Working area</figcaption></figure><figure class="sheet"><img src="img/wiring.webp" width="1400" height="904" alt="Wiring to the controller board" loading="lazy" ><figcaption>Wiring to the controller board</figcaption></figure></div>
+</div>
+</section>
+<section class="block gallery "><div class="wrap"><h2>Stress analysis</h2><p>Every printed part was checked in simulation before printing.</p><div class="cards feature"><figure class="card "><button type="button" class="zoom" aria-label="Enlarge: Stress simulation"><img src="img/g-sim.webp" width="1400" height="734" alt="Stress simulation. Blue is lightly stressed. Warmer colours show where the material works hardest." loading="lazy"></button><figcaption><b>Stress simulation</b>Blue is lightly stressed. Warmer colours show where the material works hardest.</figcaption></figure><figure class="card "><button type="button" class="zoom" aria-label="Enlarge: Where the loads act"><img src="img/g-loads.webp" width="1367" height="976" alt="Where the loads act. The red arrow is the payload; blue arrows are the arm&#x27;s own weight." loading="lazy"></button><figcaption><b>Where the loads act</b>The red arrow is the payload; blue arrows are the arm's own weight.</figcaption></figure><figure class="card "><button type="button" class="zoom" aria-label="Enlarge: Strength of every part"><img src="img/g-strength.webp" width="1400" height="827" alt="Strength of every part. How much of the material&#x27;s strength each part uses." loading="lazy"></button><figcaption><b>Strength of every part</b>How much of the material's strength each part uses.</figcaption></figure></div></div></section>
+<section class="block gallery mist"><div class="wrap"><h2>Torque analysis</h2><p>Each servo was sized against its hardest pose.</p><div class="cards feature"><figure class="card "><button type="button" class="zoom" aria-label="Enlarge: Torque on every servo"><img src="img/g-torque.webp" width="1400" height="859" alt="Torque on every servo. How much of each servo&#x27;s force the hardest pose needs." loading="lazy"></button><figcaption><b>Torque on every servo</b>How much of each servo's force the hardest pose needs.</figcaption></figure><figure class="card "><button type="button" class="zoom" aria-label="Enlarge: Torque through a movement"><img src="img/g-torquet.webp" width="1400" height="780" alt="Torque through a movement. The load on four joints, second by second." loading="lazy"></button><figcaption><b>Torque through a movement</b>The load on four joints, second by second.</figcaption></figure><figure class="card "><button type="button" class="zoom" aria-label="Enlarge: Load against reach"><img src="img/g-reach.webp" width="1400" height="830" alt="Load against reach. The further the hand is from the shoulder, the less it can lift." loading="lazy"></button><figcaption><b>Load against reach</b>The further the hand is from the shoulder, the less it can lift.</figcaption></figure></div></div></section>
+<section class="contact" id="contact">
+<div class="orbit" aria-hidden="true"><svg class="ill" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="spin" style="transform-origin:44px 46px"><circle cx="44" cy="46" r="20"/><circle cx="44" cy="46" r="24" stroke-width="5" stroke-dasharray="7.54" stroke-linecap="butt"/><circle cx="44" cy="46" r="4"/></g><g class="spinr" style="transform-origin:84px 46px"><circle cx="84" cy="46" r="12"/><circle cx="84" cy="46" r="16" stroke-width="5" stroke-dasharray="5.03" stroke-linecap="butt"/><circle cx="84" cy="46" r="4"/></g></svg></div>
+<div class="wrap">
+<div class="c-head"><h2>Have a mechanism in mind?</h2><p>Tell us what it needs to move, lift or hold. We will propose a practical path forward.</p></div>
+<ol class="c-steps"><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9h34v24H22l-9 8v-8H7zM15 18h18M15 25h12"/></svg><div><b>You send a short brief</b>The idea, what it should do, and any limits you know.</div></li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15V6h9M33 6h9v9M42 33v9h-9M15 42H6v-9M6 24h36"/></svg><div><b>We review it</b>We read it and ask about anything unclear.</div></li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5h18l9 9v29H11zM29 5v9h9M18 24h13M18 31h13M18 17h5"/></svg><div><b>We propose a path</b>Suggested scope, stages and what you would receive.</div></li></ol>
+<div class="c-panel">
+<form id="brief">
+<fieldset class="wide"><legend>What do you need?</legend><div class="chips"><button type="button" class="chip" aria-pressed="false" data-subject="Electronics &amp; PCB design inquiry">Electronics &amp; PCB design</button><button type="button" class="chip" aria-pressed="false" data-subject="Embedded &amp; connected systems inquiry">Embedded &amp; connected systems</button><button type="button" class="chip" aria-pressed="false" data-subject="Robotics &amp; automation inquiry">Robotics &amp; automation</button><button type="button" class="chip" aria-pressed="false" data-subject="R&amp;D &amp; prototyping inquiry">R&amp;D &amp; prototyping</button><button type="button" class="chip" aria-pressed="false" data-subject="Reverse engineering inquiry">Reverse engineering</button><button type="button" class="chip" aria-pressed="false" data-subject="Mechanical design inquiry">Mechanical design</button></div></fieldset>
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Your email<input name="email" type="email" autocomplete="email" required></label>
+<label class="wide">Subject<input name="subject" value="Robot arm inquiry" required></label>
+<label class="wide">Your project<textarea name="body" rows="6" required placeholder="What are you trying to make? Include target timeline and anything you already have."></textarea></label>
+<div class="wide"><button class="btn" type="submit">Create email draft</button>
+<p class="note">This opens your email app. Attach sketches or files there, then press send.</p></div>
+</form>
+<aside>
+<h3>Reach us directly</h3>
+<a class="bigmail" href="mailto:info@inventrex.net">info@inventrex.net</a>
+<button type="button" class="copy">Copy address</button><p class="tel">Phone: <a href="tel:+201006257872" dir="ltr">+20 100 625 7872</a></p><p class="tel">WhatsApp: <a href="https://wa.me/201006257872" target="_blank" rel="noopener" dir="ltr">+20 100 625 7872</a></p>
+<h3>Where we are</h3>
+<p>Obour City, Egypt</p>
+<h3>Helpful to include</h3>
+<ul><li>A short description</li><li>Sketches, photos or files</li><li>Your target timeline</li></ul>
+</aside>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap foot">
+<a class="brand" href="./"><img src="img/logo.png" width="900" height="191" alt="INVENTREX, engineering and product development"></a>
+<p>Obour City, Egypt · © <span id="year">2026</span> INVENTREX</p>
+</div>
+</footer>
+<button class="pause" type="button" aria-pressed="false">Pause motion</button>
+<dialog class="box" aria-label="Enlarged picture"><button type="button" class="close">Close</button><img alt=""><p></p></dialog>
+<script src="site.js"></script>
+</body>
+</html>
